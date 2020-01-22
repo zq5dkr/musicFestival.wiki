@@ -2,6 +2,7 @@ no musicFestival no life!
 
 ***
 
+
 [音乐节 名词解释](https://github.com/zq5dkr/musicFestival/wiki/%E9%9F%B3%E4%B9%90%E8%8A%82-%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)
 > 如果你有计划去国外看看音乐节；
 > 那么，你要在国外音乐节网站上，购买音乐节门票、音乐节套票、音乐节手环、音乐节大巴车票（城市内热门地标 - 音乐节现场）、音乐节摆渡车票（距离音乐节现场最近的车站 - 音乐节现场）、音乐节露营区入场票⛺️，所以你会接触到一些 ＇比较专业的名词＇，一头雾水
@@ -23,5 +24,18 @@ no musicFestival no life!
 
 
 ***
+
+
+[攻略_日本_富士音乐节](https://github.com/zq5dkr/musicFestival/wiki/%E6%94%BB%E7%95%A5_%E6%97%A5%E6%9C%AC_%E5%AF%8C%E5%A3%AB%E9%9F%B3%E4%B9%90%E8%8A%82)
+> * 距离音乐节现场最近的车站是：越后汤沢站（英文 Echigo Yuzawa Station）
+> * 音乐节举办地是：苗场滑雪场（英文 naeba ski）
+> * 只要你知道了这2个关键的英文名称，那么在googlemaps上面搜索定位、距离，就方便多了
+
+如果你的旅馆在 "越后汤沢站" 附近，那么每天晚上，当你从音乐节现场返程排队等候大巴车之前，要向志愿者询问清楚 "is this to Echigo Yuzawa?"，以免坐错车
+
+
+***
+
+
 
 
