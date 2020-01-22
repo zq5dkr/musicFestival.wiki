@@ -1,8 +1,8 @@
 no musicFestival no life
 
-外交部电话☎️：12308
+> 外交部电话☎️：12308
 
-外交部APP：12308APP
+> 外交部APP：12308APP
 
 ***
 
