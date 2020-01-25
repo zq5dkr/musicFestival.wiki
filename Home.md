@@ -1,5 +1,7 @@
 no musicFestival no life
 
+be safe and have fun
+
 > 外交部电话☎️：12308
 
 > 外交部APP：12308APP
